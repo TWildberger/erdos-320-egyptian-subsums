@@ -1,5 +1,7 @@
 # Erdős Problem #320: Distinct Egyptian Fraction Subsums — Lean 4.36.0 Formalization
 
+[![Palomar Registry](https://img.shields.io/badge/Palomar_Registry-PALOMAR--2026--12--20--000035-blue)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000035&version=1)
+
 Unconditional, `sorry`-free, `native_decide`-free, custom-axiom-free **Lean `v4.36.0`** (stock Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, Palomar `v0.4`) formalization of **Erdős Problem #320**, aligned token-for-token with `FormalConjectures/ErdosProblems/320.lean` in `google-deepmind/formal-conjectures`.
 
 ---
